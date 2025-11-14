@@ -1,5 +1,1 @@
-
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username={MaoZeoDung(string)})](https://github.com/anuraghazra/github-readme-stats)
-
+[![Npuru's GitHub stats](https://github-readme-stats.vercel.app/api?username=MaoZeoDung)](https://github.com/MaoZeoDung/github-readme-stats)
